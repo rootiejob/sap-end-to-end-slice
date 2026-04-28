@@ -1,0 +1,7 @@
+node_modules/
+db.sqlite
+gen/
+.cds-services.json
+default-env.json
+**/*.log
+

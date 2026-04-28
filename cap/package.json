@@ -1,0 +1,32 @@
+{
+  "name": "s4a-discovery-cap",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CAP service subscribing to Event Mesh and persisting discovery Systems",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "cds run",
+    "start:sqlite": "cross-env CDS_REQUIRES_DB_KIND=sqlite CDS_REQUIRES_MESSAGING_KIND=local cds run",
+    "deploy:sqlite": "cds deploy --to sqlite:db.sqlite",
+    "build": "cds build --production"
+  },
+  "dependencies": {
+    "@sap/cds": "^8.9.3",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@sap/cds-dk": "^8.9.3",
+    "cross-env": "^7.0.3"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "hana"
+      },
+      "messaging": {
+        "kind": "enterprise-messaging"
+      }
+    }
+  }
+}
+

@@ -1,0 +1,6 @@
+@EndUserText.label: 'Discovery - Company Code read access'
+define role ZR_CompanyCode_Disc {
+  grant select on Z_I_CompanyCode_Disc
+    where ( CompanyCode ) = aspect pfcg_auth( 'F_BKPF_BUK', 'BUKRS', CompanyCode );
+}
+

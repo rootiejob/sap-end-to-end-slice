@@ -1,0 +1,5 @@
+@EndUserText.label: 'Discovery Service'
+define service ZUI_DISCOVERY_SRV {
+  expose Z_I_CompanyCode_Disc as CompanyCodes;
+}
+

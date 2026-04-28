@@ -1,0 +1,8 @@
+node_modules/
+cap/node_modules/
+cap/db.sqlite
+cap/.cds-services.json
+cap/gen/
+.env
+**/*.log
+

@@ -1,0 +1,14 @@
+{
+  "requires": {
+    "db": {
+      "kind": "hana"
+    },
+    "messaging": {
+      "kind": "enterprise-messaging"
+    }
+  },
+  "server": {
+    "port": 4004
+  }
+}
+
